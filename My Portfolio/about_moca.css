@@ -1,0 +1,516 @@
+body {
+    margin: 0;
+    min-height: 100vh; 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+#page {
+    margin: 0;
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: background-image 0.6s ease-in-out;
+}
+
+#page::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    pointer-events: none;
+}
+
+section {
+    height: 70vh;
+}
+
+/* NAVIGATION BARS */
+.navbar {
+    background: transparent;
+    backdrop-filter: blur(10px);
+    border: 1px solid white;
+    border-radius: 10px;
+    padding: 0px;
+    margin: 20px;
+    animation: borderGlow 3s infinite alternate;
+}
+
+.navbar ul {
+    list-style-type: none;
+    overflow: hidden;
+    margin: 0px;
+    padding: 0px;
+}
+
+.navbar a {
+    color: aliceblue;
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 1.6em;
+    text-decoration: none;
+    padding: 25px 15px;
+    display: block;
+    text-align: center;
+    transition: all 0.2s ease;
+    animation: glow 1.5s infinite alternate;
+}
+
+.navbar a:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: scale(1.1);
+    box-shadow: 0 0 8px rgba(255,255,255,0.2);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border-radius: 15px;
+}
+
+        
+.navbar li {
+    float: right;
+    margin-left: 15px;
+}
+
+        
+#title {
+    float: left;
+    font-family: "Pixelify Sans", sans-serif;
+    margin: 15px;
+    color: aliceblue;
+    font-size: 2.5em;
+    position: relative;
+    animation: glow 1.5s infinite alternate;
+}
+
+
+
+
+
+/* ABOUT ME SECTION */
+.section1 {
+    position: relative; 
+    display: flex;
+    justify-content: center;
+    padding: 150px;
+    margin: 0px;
+}
+
+#heading1 {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+
+    display: flex;              
+    align-items: center;        
+    gap: 10px;                  
+
+    margin: 0;
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 3em;
+    color: aliceblue;
+    animation: glow 1.5s infinite alternate;
+
+    background: rgba(255,255,255,0.1);
+    border: 1px solid white;
+    padding: 10px 25px;
+
+    border-radius: 10px 50px 50px 10px;
+    animation: borderGlow 3s infinite alternate;
+}
+.heading-icon1 {
+    width: 40px;             
+    height: 40px;
+    object-fit: cover;     
+    background: transparent;
+    margin-left: 20px;
+    animation: glowIcon 2s infinite ease-in-out;
+}
+
+.intro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.intro-text {
+    flex: none; 
+    color: aliceblue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 1.5em;
+    background: transparent;
+    backdrop-filter: blur(10px);
+    border: 1px solid white;
+    border-radius: 10px;
+    padding: 0px;
+
+    width: 100%;
+    max-width: 800px;   
+    margin: 20px auto;  
+    animation: borderGlow 3s infinite alternate;
+}
+
+.intro-text h2 {
+    margin-bottom: 20px;
+    font-size: 3em;
+    margin: 20px;
+}
+
+.intro-text p {
+    line-height: 1.6;
+    margin-bottom: 10px;
+    margin: 20px;
+}
+
+.profile-img {
+    width: 500px;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 50%; 
+    border: 2px solid white;
+    animation: glowWhite 2s infinite ease-in-out,
+    float 3s infinite ease-in-out;
+}
+
+
+
+
+
+/* ACIVEMENTS SECTION */
+.section2 {
+    position: relative; 
+    display: flex;
+    justify-content: center;
+    padding: 190px 20px;
+}
+
+#heading2 {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+
+    display: flex;              
+    align-items: center;        
+    gap: 10px;                  
+
+    margin: 0;
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 3em;
+    color: aliceblue;
+    animation: glow 1.5s infinite alternate;
+
+    background: rgba(255,255,255,0.1);
+    border: 1px solid white;
+    padding: 10px 25px;
+
+    border-radius: 10px 50px 50px 10px;
+    animation: borderGlow 3s infinite alternate;
+}
+.heading-icon2 {
+    width: 40px;             
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%; 
+    margin-left: 20px;  
+    animation: glowWhite 2s infinite ease-in-out;   
+}
+
+.achieve {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 100px;
+}
+
+.achieve-text {
+    flex: none; 
+    width: 100%;
+    max-width: 800px;
+    min-height: 200px;
+
+    color: aliceblue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 2.1em;
+
+    background: transparent;
+    backdrop-filter: blur(10px);
+    border: 1px solid white;
+    border-radius: 10px;
+
+    padding: 20px;
+    margin: 20px auto; 
+    animation: borderGlow 3s infinite alternate;
+}
+
+
+.achieve-img {
+    width: 400px;
+    height: 650px;
+    object-fit: cover;
+    border-radius: 20px; 
+    border: 2px solid white;
+    animation: glowWhite 2s infinite ease-in-out,
+    float 3s infinite ease-in-out;
+}
+
+
+
+
+/* HOBBY SECTION */
+.section3 {
+    position: relative; 
+    display: flex;
+    flex-direction: column;   
+    align-items: center;      
+    padding: 150px 20px;
+}
+
+#heading3 {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    display: flex;              
+    align-items: center;        
+    gap: 10px;                  
+    margin: 0;
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 3em;
+    color: aliceblue;
+    animation: glow 1.5s infinite alternate;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid white;
+    padding: 10px 25px;
+    border-radius: 10px 50px 50px 10px;
+    animation: borderGlow 3s infinite alternate;
+}
+
+.heading-icon3 {
+    width: 40px;             
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%; 
+    margin-left: 20px;  
+    animation: glowWhite 2s infinite ease-in-out;   
+}
+
+.hobby-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 90px;
+}
+
+.hobby {
+  margin-bottom: 10px; 
+  text-align: center;
+  max-width: 800px;
+  background: transparent;
+  backdrop-filter: blur(10px);
+  border: 1px solid white;
+  border-radius: 10px;
+  padding: 0px;
+  animation: borderGlow 3s infinite alternate;
+}
+
+.hobby h2 {
+    font-family: "Pixelify Sans", sans-serif;
+    color: aliceblue;
+    font-size: 2.5em;
+    animation: glow 1.5s infinite alternate, float 3s infinite ease-in-out;
+    margin-bottom: 10px;
+}
+
+.hobby p {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: aliceblue;
+    font-size: 1.5em;
+    margin: 20px;
+}
+
+.hobby-img {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 20px 10px;
+  width: 100%;
+  max-width: 1000px;
+  scroll-behavior: smooth;
+  cursor: grab;
+  margin-bottom: 10px;
+}
+
+.hobby-img::-webkit-scrollbar {
+  display: none;
+}
+
+.hobby-img img {
+  width: 400px;
+  height: 300px;
+  object-fit: cover;
+  flex-shrink: 0;
+  border-radius: 10px;
+  scroll-snap-align: start;
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.hobby-img img:hover {
+  transform: translateY(-10px) scale(1.05); 
+  box-shadow: 0 10px 25px rgba(255, 255, 255, 0.4); 
+}
+
+.hobby-img.square img {
+  width: 300px;   
+  height: 300px;  
+  object-fit: cover;
+  flex-shrink: 0;
+  border-radius: 10px;
+  margin-bottom: 200px;
+  scroll-snap-align: start;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.hobby-img.square img:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(255,255,255,0.4);
+}
+
+.hobby button {
+    font-family: "Pixelify Sans", sans-serif;
+    color: aliceblue;
+    background-color: rgb(0, 160, 160);
+    font-size: 30px;
+    padding: 10px 40px;
+    border: 1px  solid white;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-bottom: 25px;
+}
+
+.hobby button:hover {
+    background-color: rgb(3, 214, 214);
+    transform: scale(1.1);
+    box-shadow: 0 0 8px rgba(255,255,255,0.2);
+    border-radius: 15px;
+}
+
+.heading-iconFinish {
+    width: 70px;             
+    height: 70px;
+    object-fit: cover;     
+    background: transparent;
+    margin-left: 20px;
+    animation: glowIcon 2s infinite ease-in-out,
+    jump 1s ease-in-out infinite;
+    transform-origin: bottom center;
+}
+
+
+
+/* ANIMATION */
+@keyframes glow {
+    0% {
+        text-shadow: 0 0 5px #fff, 0 0 10px #fff;
+        color: #e0f7ff;
+    }
+    50% {
+        text-shadow: 0 0 10px #fff, 0 0 15px #aaf;
+        color: #ffffff;
+    }
+    100% {
+        text-shadow: 0 0 5px #fff, 0 0 10px #fff;
+        color: #e0f7ff;
+    }
+}
+
+@keyframes glowWhite {
+    0% {
+        box-shadow: 0 0 5px #fff, 0 0 15px #fff;
+    }
+    50% {
+        box-shadow: 0 0 10px #fff, 0 0 20px #aaf;
+    }
+    100% {
+        box-shadow: 0 0 5px #fff, 0 0 15px #fff;
+    }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes glowIcon {
+    0% {
+        filter: drop-shadow(0 0 3px #0ff)
+                drop-shadow(0 0 5px #0ff);
+    }
+    50% {
+        filter: drop-shadow(0 0 6px #0ff)
+                drop-shadow(0 0 12px #00eaff);
+    }
+    100% {
+        filter: drop-shadow(0 0 3px #0ff)
+                drop-shadow(0 0 5px #0ff);
+    }
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+    100% { transform: translateY(0); }
+}
+
+@keyframes jump {
+  0%, 20%, 100% {
+    transform: translateY(0);
+  }
+  50%, 60% {
+    transform: translateY(-20px); 
+  }
+}
+
+@keyframes borderGlow {
+  0% {
+    border-color: aliceblue;
+    box-shadow: 
+      0 0 5px aliceblue,
+      inset 0 0 5px aliceblue;
+  }
+  50% {
+    border-color: #e6f7ff; 
+    box-shadow: 
+      0 0 15px #e6f7ff,
+      inset 0 0 10px #e6f7ff;
+  }
+  100% {
+    border-color: aliceblue;
+    box-shadow: 
+      0 0 5px aliceblue,
+      inset 0 0 5px aliceblue;
+  }
+}
+
+/* Animation of visble contents */
+.fade-up {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease;
+}
+
+.fade-up.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#page {
+  transition: background-image 0.5s ease;
+}

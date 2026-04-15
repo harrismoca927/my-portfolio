@@ -1,0 +1,228 @@
+body {
+    background-image: url(https://i.pinimg.com/originals/8c/95/0c/8c950c97a9a1cc4c3b91e595616ad852.gif),
+    url(photo/portfolio_bg.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    margin: 0px;
+}
+
+.navbar {
+    background: transparent;
+    backdrop-filter: blur(10px);
+    border: 1px solid white;
+    border-radius: 10px;
+    padding: 0px;
+    margin: 20px;
+    animation: borderGlow 3s infinite alternate;
+    margin-bottom: 100px;
+}
+
+.navbar ul {
+    list-style-type: none;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar a {
+    color: aliceblue;
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 1.6em;
+    text-decoration: none;
+    padding: 25px 15px;
+    display: block;
+    text-align: center;
+    transition: all 0.2s ease;
+    animation: glow 1.5s infinite alternate;
+}
+
+.navbar a:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: scale(1.1);
+    box-shadow: 0 0 8px rgba(255,255,255,0.2);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border-radius: 15px;
+}
+
+.navbar li {
+    float: right;
+    margin-left: 15px;
+}
+
+#title {
+    float: left;
+    font-family: "Pixelify Sans", sans-serif;
+    margin: 15px;
+    color: aliceblue;
+    font-size: 2.5em;
+    position: relative;
+    animation: glow 1.5s infinite alternate;
+}
+
+
+
+
+/* PORTFOLIO IMAGES */
+.portfolio-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 90px;
+}
+
+.portfolio {
+  margin-bottom: 10px; 
+  text-align: center;
+  max-width: 800px;
+  padding: 0px;
+}
+
+.portfolio h2 {
+    font-family: "Pixelify Sans", sans-serif;
+    color: aliceblue;
+    font-size: 3em;
+    animation: glow 1.5s infinite alternate, float 3s infinite ease-in-out;
+    margin-bottom: 10px;
+}
+
+.portfolio-img {
+  overflow: hidden;
+  width: 100%;
+  max-width: 1000px;
+  margin-bottom: 10px;
+  padding: 20px 10px;
+
+  border: 1px solid white;        
+  border-radius: 10px;            
+  backdrop-filter: blur(10px);   
+  animation: borderGlow 3s infinite alternate;
+}
+
+.track {
+  display: flex;
+  gap: 20px;
+  width: max-content;
+
+  animation: scrollRight 25s linear infinite;
+}
+
+.track img {
+  width: 400px;
+  height: 300px;
+  object-fit: cover;
+  flex-shrink: 0;
+  border-radius: 10px;
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.track img:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 10px 25px rgb(255, 255, 255);
+}
+
+.portfolio-img:hover .track {
+  animation-play-state: paused;
+}
+
+.portfolio-vid {
+    display: flex;
+    justify-content: center;  
+    align-items: center;      
+    gap: 20px;                
+    flex-wrap: wrap;          
+    margin-bottom: 20px;
+}
+
+.portfolio-vid video {
+    width: 300px;             
+    height: 200px;            
+    border-radius: 10px;
+    border: 2px solid aliceblue;
+    background: black;
+    box-shadow: 0 0 5px aliceblue, inset 0 0 5px aliceblue;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.portfolio-vid video:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px aliceblue, inset 0 0 10px aliceblue;
+}
+
+/* ANIMATION */
+@keyframes glow {
+    0% {
+        text-shadow: 0 0 5px #fff, 0 0 10px #fff;
+        color: #e0f7ff;
+    }
+    50% {
+        text-shadow: 0 0 10px #fff, 0 0 15px #aaf;
+        color: #ffffff;
+    }
+    100% {
+        text-shadow: 0 0 5px #fff, 0 0 10px #fff;
+        color: #e0f7ff;
+    }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scrollRight {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+    100% { transform: translateY(0); }
+}
+
+@keyframes borderGlow {
+  0% {
+    border-color: aliceblue;
+    box-shadow: 
+      0 0 5px aliceblue,
+      inset 0 0 5px aliceblue;
+  }
+  50% {
+    border-color: #e6f7ff; 
+    box-shadow: 
+      0 0 15px #e6f7ff,
+      inset 0 0 10px #e6f7ff;
+  }
+  100% {
+    border-color: aliceblue;
+    box-shadow: 
+      0 0 5px aliceblue,
+      inset 0 0 5px aliceblue;
+  }
+}
+
+/* Animation of visble contents */
+.fade-up {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease;
+}
+
+.fade-up.show {
+    opacity: 1;
+    transform: translateY(0);
+}
